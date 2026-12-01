@@ -4,11 +4,11 @@ Three Jupyter notebooks that take Gaussian splatting apart, from a single 2D Gau
 comparing a reconstructed splat with an AI-generated one. Made for a guest lecture for
 AI students at Howest (AI Lab).
 
-| Notebook | What you do | GPU |
-|---|---|---|
-| [`01_splat_from_scratch_2d`](01_splat_from_scratch_2d.ipynb) | Build a 2D splat renderer in PyTorch, fit an image with Gaussians, densify and prune | optional (faster) |
-| [`02_inside_a_reconstruction`](02_inside_a_reconstruction.ipynb) | Open a real 3DGS reconstruction: cameras, point cloud, floaters, a size budget, spherical harmonics | yes (CUDA) |
-| [`03_reconstruction_vs_generation`](03_reconstruction_vs_generation.ipynb) | Put a reconstruction next to a TripoSplat generation of the same object, then turn both into meshes and colliders | yes (CUDA) |
+| Notebook | What you do | GPU | Colab |
+|---|---|---|---|
+| [`01_splat_from_scratch_2d`](01_splat_from_scratch_2d.ipynb) | Build a 2D splat renderer in PyTorch, fit an image with Gaussians, densify and prune | optional (faster) | [Open in Colab](https://colab.research.google.com/github/HowestAILab/gaussian-splat-notebooks/blob/main/01_splat_from_scratch_2d.ipynb) |
+| [`02_inside_a_reconstruction`](02_inside_a_reconstruction.ipynb) | Open a real 3DGS reconstruction: cameras, point cloud, floaters, a size budget, spherical harmonics | yes (CUDA) | [Open in Colab](https://colab.research.google.com/github/HowestAILab/gaussian-splat-notebooks/blob/main/02_inside_a_reconstruction.ipynb) |
+| [`03_reconstruction_vs_generation`](03_reconstruction_vs_generation.ipynb) | Put a reconstruction next to a TripoSplat generation of the same object, then turn both into meshes and colliders | yes (CUDA) | [Open in Colab](https://colab.research.google.com/github/HowestAILab/gaussian-splat-notebooks/blob/main/03_reconstruction_vs_generation.ipynb) |
 
 All the code is already in the notebooks: run the cells one by one and play with the
 numbers at **Try it yourself**. Everything they need is in this repository, so they run
@@ -43,9 +43,10 @@ ffmpeg -framerate 30 -i out/frames/f_%04d.png -c:v libx264 -pix_fmt yuv420p -crf
 
 ### Google Colab
 
-Open a notebook from GitHub in Colab (*File → Open notebook → GitHub*, paste this
-repository's URL), choose a GPU runtime (*Runtime → Change runtime type → T4 GPU*) and run
-the cells in order. The first code cell notices it runs in Colab: it clones this
+Click **Open in Colab** next to a notebook in the table above (or *File → Open notebook →
+GitHub* in Colab and paste this repository's URL), choose a GPU runtime (*Runtime → Change runtime type → T4 GPU*) and run
+the cells in order. To keep your changes, use *File → Save a copy in Drive*. The first
+code cell notices it runs in Colab: it clones this
 repository (for `data/` and `gastles_utils.py`) and installs gsplat. The first render in
 notebooks 2 and 3 compiles gsplat's CUDA code, which takes a few minutes once per session.
 

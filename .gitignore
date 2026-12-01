@@ -1,0 +1,6 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+# written by the notebooks
+reconstruction/
+comparison/

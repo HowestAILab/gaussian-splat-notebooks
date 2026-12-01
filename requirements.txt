@@ -1,0 +1,12 @@
+# Install PyTorch first, with the build for your CUDA version (see README).
+gsplat==1.5.3
+numpy
+scipy
+matplotlib
+pillow
+scikit-image
+plotly
+trimesh
+fast-simplification
+jupyterlab
+ipywidgets
